@@ -1,0 +1,1012 @@
+{
+  "run_id": "loom-demo",
+  "status": "completed",
+  "target_count": 30,
+  "result_count": 30,
+  "metrics": {
+    "processed_count": 30,
+    "success_count": 30,
+    "failed_count": 0,
+    "blocked_count": 0,
+    "retry_count": 0,
+    "timeout_count": 0,
+    "records_per_second": 0.39,
+    "average_latency_ms": 3955.95,
+    "p50_latency_ms": 3787.28,
+    "p95_latency_ms": 5982.03,
+    "p99_latency_ms": 6409.96,
+    "elapsed_seconds": 76.76
+  },
+  "results": [
+    {
+      "url": "http://127.0.0.1:8100/item/3",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 3863.71,
+      "data": {
+        "title": "RepoGuard Test Product 3",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$129.99",
+        "category": "Category 3",
+        "item_id": "Item ID: 3",
+        "_metadata": {
+          "title": "RepoGuard Test Item 3",
+          "description": "Controlled RepoGuard scraping test item 3",
+          "canonical": "http://127.0.0.1:8100/item/3",
+          "url": "http://127.0.0.1:8100/item/3"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-6189349568ef",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3863.71,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:21.790054+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/2",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 4878.93,
+      "data": {
+        "title": "RepoGuard Test Product 2",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$119.99",
+        "category": "Category 2",
+        "item_id": "Item ID: 2",
+        "_metadata": {
+          "title": "RepoGuard Test Item 2",
+          "description": "Controlled RepoGuard scraping test item 2",
+          "canonical": "http://127.0.0.1:8100/item/2",
+          "url": "http://127.0.0.1:8100/item/2"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-56b66e2aa5df",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4878.93,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:22.804182+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/1",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 4883.12,
+      "data": {
+        "title": "RepoGuard Test Product 1",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$109.99",
+        "category": "Category 1",
+        "item_id": "Item ID: 1",
+        "_metadata": {
+          "title": "RepoGuard Test Item 1",
+          "description": "Controlled RepoGuard scraping test item 1",
+          "canonical": "http://127.0.0.1:8100/item/1",
+          "url": "http://127.0.0.1:8100/item/1"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-8ff31e2a5503",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4883.12,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:22.806781+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/4",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 3576.74,
+      "data": {
+        "title": "RepoGuard Test Product 4",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$139.99",
+        "category": "Category 4",
+        "item_id": "Item ID: 4",
+        "_metadata": {
+          "title": "RepoGuard Test Item 4",
+          "description": "Controlled RepoGuard scraping test item 4",
+          "canonical": "http://127.0.0.1:8100/item/4",
+          "url": "http://127.0.0.1:8100/item/4"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-e1a20af31e44",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3576.74,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:25.518383+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/5",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 4705.14,
+      "data": {
+        "title": "RepoGuard Test Product 5",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$149.99",
+        "category": "Category 5",
+        "item_id": "Item ID: 5",
+        "_metadata": {
+          "title": "RepoGuard Test Item 5",
+          "description": "Controlled RepoGuard scraping test item 5",
+          "canonical": "http://127.0.0.1:8100/item/5",
+          "url": "http://127.0.0.1:8100/item/5"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-1f99c1342c6b",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4705.14,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:27.762410+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/6",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 6450.71,
+      "data": {
+        "title": "RepoGuard Test Product 6",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$159.99",
+        "category": "Category 1",
+        "item_id": "Item ID: 6",
+        "_metadata": {
+          "title": "RepoGuard Test Item 6",
+          "description": "Controlled RepoGuard scraping test item 6",
+          "canonical": "http://127.0.0.1:8100/item/6",
+          "url": "http://127.0.0.1:8100/item/6"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-6686c0a77037",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 6450.71,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:29.700733+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/7",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 6310.18,
+      "data": {
+        "title": "RepoGuard Test Product 7",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$169.99",
+        "category": "Category 2",
+        "item_id": "Item ID: 7",
+        "_metadata": {
+          "title": "RepoGuard Test Item 7",
+          "description": "Controlled RepoGuard scraping test item 7",
+          "canonical": "http://127.0.0.1:8100/item/7",
+          "url": "http://127.0.0.1:8100/item/7"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-8b349fc2695d",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 6310.18,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:31.962273+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/8",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 5580.96,
+      "data": {
+        "title": "RepoGuard Test Product 8",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$179.99",
+        "category": "Category 3",
+        "item_id": "Item ID: 8",
+        "_metadata": {
+          "title": "RepoGuard Test Item 8",
+          "description": "Controlled RepoGuard scraping test item 8",
+          "canonical": "http://127.0.0.1:8100/item/8",
+          "url": "http://127.0.0.1:8100/item/8"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-85ce8fe81d73",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 5580.96,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:33.831006+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/9",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 4828.19,
+      "data": {
+        "title": "RepoGuard Test Product 9",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$189.99",
+        "category": "Category 4",
+        "item_id": "Item ID: 9",
+        "_metadata": {
+          "title": "RepoGuard Test Item 9",
+          "description": "Controlled RepoGuard scraping test item 9",
+          "canonical": "http://127.0.0.1:8100/item/9",
+          "url": "http://127.0.0.1:8100/item/9"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-88d4f688aaba",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4828.19,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:34.889474+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/10",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 4340.46,
+      "data": {
+        "title": "RepoGuard Test Product 10",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$199.99",
+        "category": "Category 5",
+        "item_id": "Item ID: 10",
+        "_metadata": {
+          "title": "RepoGuard Test Item 10",
+          "description": "Controlled RepoGuard scraping test item 10",
+          "canonical": "http://127.0.0.1:8100/item/10",
+          "url": "http://127.0.0.1:8100/item/10"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-fcb9be0ba83a",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4340.46,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:36.614536+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/11",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 4019.71,
+      "data": {
+        "title": "RepoGuard Test Product 11",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$209.99",
+        "category": "Category 1",
+        "item_id": "Item ID: 11",
+        "_metadata": {
+          "title": "RepoGuard Test Item 11",
+          "description": "Controlled RepoGuard scraping test item 11",
+          "canonical": "http://127.0.0.1:8100/item/11",
+          "url": "http://127.0.0.1:8100/item/11"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-dddbdfa56fe9",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4019.71,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:38.048269+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/12",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 3514.42,
+      "data": {
+        "title": "RepoGuard Test Product 12",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$219.99",
+        "category": "Category 2",
+        "item_id": "Item ID: 12",
+        "_metadata": {
+          "title": "RepoGuard Test Item 12",
+          "description": "Controlled RepoGuard scraping test item 12",
+          "canonical": "http://127.0.0.1:8100/item/12",
+          "url": "http://127.0.0.1:8100/item/12"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-88432a01ed18",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3514.42,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:38.846508+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/13",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 4379.84,
+      "data": {
+        "title": "RepoGuard Test Product 13",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$229.99",
+        "category": "Category 3",
+        "item_id": "Item ID: 13",
+        "_metadata": {
+          "title": "RepoGuard Test Item 13",
+          "description": "Controlled RepoGuard scraping test item 13",
+          "canonical": "http://127.0.0.1:8100/item/13",
+          "url": "http://127.0.0.1:8100/item/13"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-2bf0831e7a50",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4379.84,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:41.364217+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/15",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 2582.14,
+      "data": {
+        "title": "RepoGuard Test Product 15",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$249.99",
+        "category": "Category 5",
+        "item_id": "Item ID: 15",
+        "_metadata": {
+          "title": "RepoGuard Test Item 15",
+          "description": "Controlled RepoGuard scraping test item 15",
+          "canonical": "http://127.0.0.1:8100/item/15",
+          "url": "http://127.0.0.1:8100/item/15"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-a6613b1f04a4",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 2582.14,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:41.919133+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/14",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 4597.23,
+      "data": {
+        "title": "RepoGuard Test Product 14",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$239.99",
+        "category": "Category 4",
+        "item_id": "Item ID: 14",
+        "_metadata": {
+          "title": "RepoGuard Test Item 14",
+          "description": "Controlled RepoGuard scraping test item 14",
+          "canonical": "http://127.0.0.1:8100/item/14",
+          "url": "http://127.0.0.1:8100/item/14"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-ca0da4278f87",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4597.23,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:42.795667+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/16",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 3658.71,
+      "data": {
+        "title": "RepoGuard Test Product 16",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$259.99",
+        "category": "Category 1",
+        "item_id": "Item ID: 16",
+        "_metadata": {
+          "title": "RepoGuard Test Item 16",
+          "description": "Controlled RepoGuard scraping test item 16",
+          "canonical": "http://127.0.0.1:8100/item/16",
+          "url": "http://127.0.0.1:8100/item/16"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-15552575c164",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3658.71,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:45.163056+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/17",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 3044.53,
+      "data": {
+        "title": "RepoGuard Test Product 17",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$269.99",
+        "category": "Category 2",
+        "item_id": "Item ID: 17",
+        "_metadata": {
+          "title": "RepoGuard Test Item 17",
+          "description": "Controlled RepoGuard scraping test item 17",
+          "canonical": "http://127.0.0.1:8100/item/17",
+          "url": "http://127.0.0.1:8100/item/17"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-e74fd7d0a1f9",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3044.53,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:45.427554+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/18",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 3363.81,
+      "data": {
+        "title": "RepoGuard Test Product 18",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$279.99",
+        "category": "Category 3",
+        "item_id": "Item ID: 18",
+        "_metadata": {
+          "title": "RepoGuard Test Item 18",
+          "description": "Controlled RepoGuard scraping test item 18",
+          "canonical": "http://127.0.0.1:8100/item/18",
+          "url": "http://127.0.0.1:8100/item/18"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-25a77009a2ae",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3363.81,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:46.365166+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/19",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 2884.4,
+      "data": {
+        "title": "RepoGuard Test Product 19",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$289.99",
+        "category": "Category 4",
+        "item_id": "Item ID: 19",
+        "_metadata": {
+          "title": "RepoGuard Test Item 19",
+          "description": "Controlled RepoGuard scraping test item 19",
+          "canonical": "http://127.0.0.1:8100/item/19",
+          "url": "http://127.0.0.1:8100/item/19"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-d4743e6822cb",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 2884.4,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:48.238537+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/20",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 3612.47,
+      "data": {
+        "title": "RepoGuard Test Product 20",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$299.99",
+        "category": "Category 5",
+        "item_id": "Item ID: 20",
+        "_metadata": {
+          "title": "RepoGuard Test Item 20",
+          "description": "Controlled RepoGuard scraping test item 20",
+          "canonical": "http://127.0.0.1:8100/item/20",
+          "url": "http://127.0.0.1:8100/item/20"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-7b2621001e69",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3612.47,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:49.539393+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/21",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 4141.89,
+      "data": {
+        "title": "RepoGuard Test Product 21",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$309.99",
+        "category": "Category 1",
+        "item_id": "Item ID: 21",
+        "_metadata": {
+          "title": "RepoGuard Test Item 21",
+          "description": "Controlled RepoGuard scraping test item 21",
+          "canonical": "http://127.0.0.1:8100/item/21",
+          "url": "http://127.0.0.1:8100/item/21"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-987807fec097",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4141.89,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:50.783737+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/22",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 4374.25,
+      "data": {
+        "title": "RepoGuard Test Product 22",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$319.99",
+        "category": "Category 2",
+        "item_id": "Item ID: 22",
+        "_metadata": {
+          "title": "RepoGuard Test Item 22",
+          "description": "Controlled RepoGuard scraping test item 22",
+          "canonical": "http://127.0.0.1:8100/item/22",
+          "url": "http://127.0.0.1:8100/item/22"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-359769b1bbf1",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4374.25,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:52.861904+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/23",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 4204.91,
+      "data": {
+        "title": "RepoGuard Test Product 23",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$329.99",
+        "category": "Category 3",
+        "item_id": "Item ID: 23",
+        "_metadata": {
+          "title": "RepoGuard Test Item 23",
+          "description": "Controlled RepoGuard scraping test item 23",
+          "canonical": "http://127.0.0.1:8100/item/23",
+          "url": "http://127.0.0.1:8100/item/23"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-3f6a181d2f49",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 4204.91,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:54.046176+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/24",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 3710.84,
+      "data": {
+        "title": "RepoGuard Test Product 24",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$339.99",
+        "category": "Category 4",
+        "item_id": "Item ID: 24",
+        "_metadata": {
+          "title": "RepoGuard Test Item 24",
+          "description": "Controlled RepoGuard scraping test item 24",
+          "canonical": "http://127.0.0.1:8100/item/24",
+          "url": "http://127.0.0.1:8100/item/24"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-c7bbb2b8c481",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3710.84,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:54.980908+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/25",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 2880.51,
+      "data": {
+        "title": "RepoGuard Test Product 25",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$349.99",
+        "category": "Category 5",
+        "item_id": "Item ID: 25",
+        "_metadata": {
+          "title": "RepoGuard Test Item 25",
+          "description": "Controlled RepoGuard scraping test item 25",
+          "canonical": "http://127.0.0.1:8100/item/25",
+          "url": "http://127.0.0.1:8100/item/25"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-08b567587d24",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 2880.51,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:55.968511+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/26",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 3005.24,
+      "data": {
+        "title": "RepoGuard Test Product 26",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$359.99",
+        "category": "Category 1",
+        "item_id": "Item ID: 26",
+        "_metadata": {
+          "title": "RepoGuard Test Item 26",
+          "description": "Controlled RepoGuard scraping test item 26",
+          "canonical": "http://127.0.0.1:8100/item/26",
+          "url": "http://127.0.0.1:8100/item/26"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-0944c06a2651",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3005.24,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:57.349859+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/27",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 3050.78,
+      "data": {
+        "title": "RepoGuard Test Product 27",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$369.99",
+        "category": "Category 2",
+        "item_id": "Item ID: 27",
+        "_metadata": {
+          "title": "RepoGuard Test Item 27",
+          "description": "Controlled RepoGuard scraping test item 27",
+          "canonical": "http://127.0.0.1:8100/item/27",
+          "url": "http://127.0.0.1:8100/item/27"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-e97b3255b88a",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3050.78,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:58.169238+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/28",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-3",
+      "latency_ms": 3409.08,
+      "data": {
+        "title": "RepoGuard Test Product 28",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$379.99",
+        "category": "Category 3",
+        "item_id": "Item ID: 28",
+        "_metadata": {
+          "title": "RepoGuard Test Item 28",
+          "description": "Controlled RepoGuard scraping test item 28",
+          "canonical": "http://127.0.0.1:8100/item/28",
+          "url": "http://127.0.0.1:8100/item/28"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-3",
+          "session_id": "worker-3-65f096d1f573",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 3409.08,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:43:59.489693+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/29",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-1",
+      "latency_ms": 2645.66,
+      "data": {
+        "title": "RepoGuard Test Product 29",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$389.99",
+        "category": "Category 4",
+        "item_id": "Item ID: 29",
+        "_metadata": {
+          "title": "RepoGuard Test Item 29",
+          "description": "Controlled RepoGuard scraping test item 29",
+          "canonical": "http://127.0.0.1:8100/item/29",
+          "url": "http://127.0.0.1:8100/item/29"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-1",
+          "session_id": "worker-1-adc7ec0b921f",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 2645.66,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:44:00.095208+00:00"
+        }
+      },
+      "error": null
+    },
+    {
+      "url": "http://127.0.0.1:8100/item/30",
+      "status": "success",
+      "http_status": 200,
+      "worker_id": "worker-2",
+      "latency_ms": 2179.99,
+      "data": {
+        "title": "RepoGuard Test Product 30",
+        "description": "Controlled test product used to validate RepoGuard Agentic AI web scraping.",
+        "price": "$399.99",
+        "category": "Category 5",
+        "item_id": "Item ID: 30",
+        "_metadata": {
+          "title": "RepoGuard Test Item 30",
+          "description": "Controlled RepoGuard scraping test item 30",
+          "canonical": "http://127.0.0.1:8100/item/30",
+          "url": "http://127.0.0.1:8100/item/30"
+        },
+        "_scrape_runtime": {
+          "worker_id": "worker-2",
+          "session_id": "worker-2-38e976ac407d",
+          "proxy_id": null,
+          "attempt": 1,
+          "http_status": 200,
+          "latency_ms": 2179.99,
+          "status": "success",
+          "blocked": false,
+          "challenge_detected": false,
+          "timestamp": "2026-10-06T22:44:00.529712+00:00"
+        }
+      },
+      "error": null
+    }
+  ]
+}
