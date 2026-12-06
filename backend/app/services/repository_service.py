@@ -283,11 +283,7 @@ def ingest_github_repository(
     # Remove previous clone if present
     # ---------------------------------
 
-    if clone_path.exists():
-        shutil.rmtree(
-            clone_path,
-            ignore_errors=True,
-        )
+    _cleanup_workspace(clone_path)
 
     try:
 
@@ -340,11 +336,7 @@ def ingest_github_repository(
 
         # Only remove the persistent workspace when
         # ingestion itself fails.
-        if clone_path.exists():
-            shutil.rmtree(
-                clone_path,
-                ignore_errors=True,
-            )
+        _cleanup_workspace(clone_path)
 
         raise RepositoryIngestionError(
             f"GitHub repository ingestion failed: {exc}"
