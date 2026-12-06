@@ -9,10 +9,9 @@ async def main():
     job_id = uuid.uuid4()
 
     urls = [
-        "http://127.0.0.1:8100/item/1",
-        "http://127.0.0.1:8100/item/2",
-        "http://127.0.0.1:8100/item/3",
-    ]
+    f"http://127.0.0.1:8100/item/{i}"
+    for i in range(1, 31)
+]
 
     selector_map = {
         "title": ".item-title",
@@ -28,7 +27,7 @@ async def main():
         delay_ms=250,
         max_retries=1,
         retry_delay_ms=250,
-        headless=True,
+        headless=False,
     )
 
     print("Starting scraper service test...")

@@ -27,10 +27,9 @@ async def main():
     )
 
     urls = [
-        "http://127.0.0.1:8100/item/1",
-        "http://127.0.0.1:8100/item/2",
-        "http://127.0.0.1:8100/item/3",
-    ]
+    f"http://127.0.0.1:8100/item/{i}"
+    for i in range(1, 31)
+]
 
     try:
         print("Running scraper...")
