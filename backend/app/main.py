@@ -3,6 +3,7 @@ import sys
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
 
 from app.api.routes import router as audit_router
 from app.api.repository_routes import router as repository_router
@@ -53,6 +54,11 @@ app.include_router(architecture_router)
 app.include_router(dependency_router)
 app.include_router(testing_router)
 app.include_router(scraping_router)
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse(url="/docs")
 
 
 @app.get("/health")
